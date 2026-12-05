@@ -23,16 +23,6 @@ window.GIFT4U_PROJECTS = [
     image: "img/letter.jpg",
   },
   {
-    id: "career",
-    status: "live",
-    title: "职业方向探索",
-    tag: "前 5 题免费",
-    desc: "36 道生活情境题，看清职业兴趣、优势和工作偏好，给出可以先尝试的方向。",
-    url: "https://career.gift4ui.com",
-    glyph: "🧭",
-    colors: ["#1e3a5f", "#3b82a0", "#7cc4b8"],
-  },
-  {
     id: "card",
     status: "soon",
     title: "在线贺卡",
